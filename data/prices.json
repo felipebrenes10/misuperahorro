@@ -2,7 +2,7 @@
   "source": "CholloSúper",
   "source_url": "https://chollosuper.com/datos",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-15T07:46:27+00:00",
+  "updated_at": "2026-12-16T04:46:57+00:00",
   "price_date": "2026-12-15",
   "scope": "Precios de referencia, no comprobados en Brenes. DIA: Granollers/Cataluña por defecto.",
   "kind": "bajadas_del_dia_no_catalogo_completo",
@@ -24,6 +24,21 @@
     },
     {
       "id": "chollo-2",
+      "name": "Chocobiscuit de chocolate con leche MILKA, caja 150 g",
+      "size": "0.15 kg",
+      "store": "Mercadona",
+      "price": 1.25,
+      "date": "2026-12-15",
+      "type": "regular",
+      "end": "",
+      "demo": false,
+      "source": "CholloSúper (CC BY 4.0) · referencia no verificada en Brenes",
+      "product_url": "https://chollosuper.com/precio/chocobiscuit-de-chocolate-con-leche-milka-caja-150-g-p635",
+      "region": "Referencia online; DIA: Granollers/Cataluña por defecto",
+      "origin": "chollosuper"
+    },
+    {
+      "id": "chollo-3",
       "name": "Cheetos cola y vainilla 75 g",
       "size": "75 g",
       "store": "DIA",
@@ -34,21 +49,6 @@
       "demo": false,
       "source": "CholloSúper (CC BY 4.0) · referencia no verificada en Brenes",
       "product_url": "https://chollosuper.com/precio/cheetos-cola-y-vainilla-75-g-p110133",
-      "region": "Referencia online; DIA: Granollers/Cataluña por defecto",
-      "origin": "chollosuper"
-    },
-    {
-      "id": "chollo-3",
-      "name": "Salmón ahumado corte sashimi La Balinesa 100 g",
-      "size": "100 g",
-      "store": "DIA",
-      "price": 4.65,
-      "date": "2026-12-14",
-      "type": "regular",
-      "end": "",
-      "demo": false,
-      "source": "CholloSúper (CC BY 4.0) · referencia no verificada en Brenes",
-      "product_url": "https://chollosuper.com/precio/salmon-ahumado-corte-sashimi-la-balinesa-100-g-p183703",
       "region": "Referencia online; DIA: Granollers/Cataluña por defecto",
       "origin": "chollosuper"
     }
